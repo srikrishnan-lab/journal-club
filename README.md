@@ -18,6 +18,6 @@ Meetings are held from 2:30-3:30pm weekly on Mondays in 319 Riley-Robb.
 | 11/09 |          | Cancelled: DMDU |
 | 11/16 |          | Cancelled: IAMC |
 | 11/23 |   Yifan  | [Observed heavy precipitation increase confirms theory and early models](https://www.nature.com/articles/nclimate3110) |
-| 11/30 |   Nino   |   |
+| 11/30 |   Nino   |  [Estimates of present and future flood risk in the conterminous United States](https://iopscience.iop.org/article/10.1088/1748-9326/aaac65?utm_source=researchgate.net&utm_medium=article) |
 | 12/07 |          | Cancelled: AGU |
 | 12/14 |          |   |
